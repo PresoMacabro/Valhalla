@@ -1,0 +1,4 @@
+# Project limits. Keep the user's sandbox, approval policy and model.
+[agents]
+max_concurrent_threads_per_session = 3
+max_depth = 1

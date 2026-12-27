@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "vscjava.vscode-java-pack",
+    "vscjava.vscode-gradle",
+    "openai.chatgpt",
+    "anthropic.claude-code",
+    "ms-vscode.powershell"
+  ]
+}

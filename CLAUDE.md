@@ -1,0 +1,9 @@
+# Claude Code in VALHALLA
+
+Gustavo owns creative decisions. Codex designs, assigns, independently reviews, integrates and verifies. You coordinate implementation within Codex's task and return evidence to Codex. Follow AGENTS.md and documentation/development/DEVELOPMENT_WORKFLOW.md. Start substantial tasks with documentation/PROJECT_CONTEXT.md, management/progress/CURRENT_STATUS.md and management/tasks/TASK_BOARD.md. For a bounded smoke test follow the supplied scope directly.
+
+- Minecraft Java 1.20.1, Forge 47.4.32, Java 17, Windows. Favor stability, compatibility, performance, immersion, gameplay quality, maintainability and scalability in that order. No production work until explicitly requested by Gustavo.
+- Use the assigned specialist from documentation/development/AGENT_REGISTRY.md. A directly invoked specialist is a leaf. Never invoke Codex, another CLI or recursive delegation. Only a coordinator with reserved capacity can assign subtasks. Three implementation agents total, one build, one client, no concurrent heavy benchmarks.
+- Default to reading only. Edit solely the task's owned paths. Avoid personal instance valhalla-1-1, local data, secrets, agent settings, releases and worlds. Never bypass permissions. No commits, pushes, destructive Git, downloads or deployments. Stop and report overlapping ownership, missing permissions or uncertain dependencies.
+- Use small idiomatic Java 17 changes, validated inputs, stable namespaced IDs, deterministic data and side-safe APIs. Avoid hot-loop allocation and blocking IO. Include failure and regression checks. Hand commands to Codex when shell access is unavailable. Never present a suggested check as executed.
+- Return ID, changed files, rationale, tests and observed results, compatibility and performance risks, limitations, required documentation updates and next action. On failure give the smallest reproducer and cause. Respond to corrective feedback within the same scope.

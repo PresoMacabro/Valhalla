@@ -1,0 +1,49 @@
+{
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-17",
+      "path": "D:\\Minecraft\\Sklauncher\\runtime\\java-runtime-gamma\\windows-x64\\java-runtime-gamma",
+      "default": true
+    }
+  ],
+  "java.import.gradle.java.home": "D:\\Minecraft\\Sklauncher\\runtime\\java-runtime-gamma\\windows-x64\\java-runtime-gamma",
+  "java.import.gradle.user.home": "D:\\Minecraft\\Sklauncher\\instances\\Valhalla\\.local\\gradle",
+  "java.import.gradle.wrapper.enabled": true,
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "java.autobuild.enabled": false,
+  "java.import.exclusions": [
+    "**/.local/**",
+    "**/valhalla-1-1/**",
+    "**/.worktrees/**",
+    "**/run/**",
+    "**/build/**",
+    "**/.gradle/**"
+  ],
+  "gradle.autoDetect": "off",
+  "gradle.nestedProjects": false,
+  "files.watcherExclude": {
+    "**/valhalla-1-1/**": true,
+    "**/.local/**": true,
+    "**/.gradle/**": true,
+    "**/build/**": true,
+    "**/run/**": true,
+    "**/.worktrees/**": true
+  },
+  "search.exclude": {
+    "**/valhalla-1-1/**": true,
+    "**/.local/**": true,
+    "**/.gradle/**": true,
+    "**/build/**": true,
+    "**/run/**": true,
+    "**/.worktrees/**": true
+  },
+  "files.exclude": {
+    ".local": true,
+    "**/.gradle": true
+  },
+  "terminal.integrated.env.windows": {
+    "JAVA_HOME": "D:\\Minecraft\\Sklauncher\\runtime\\java-runtime-gamma\\windows-x64\\java-runtime-gamma",
+    "PATH": "D:\\Minecraft\\Sklauncher\\runtime\\java-runtime-gamma\\windows-x64\\java-runtime-gamma\\bin;${env:PATH}",
+    "GRADLE_USER_HOME": "${workspaceFolder}\\.local\\gradle"
+  }
+}

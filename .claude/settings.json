@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./valhalla-1-1/**)",
+      "Edit(./valhalla-1-1/**)",
+      "Read(./.local/**)",
+      "Edit(./.local/**)",
+      "Read(./backups/**)",
+      "Read(./.env*)",
+      "Read(./**/.env*)",
+      "Read(./**/secrets/**)",
+      "Read(./**/credentials*.json)",
+      "Read(./**/*.key)",
+      "Read(./**/*.pem)",
+      "Edit(./.git/**)",
+      "Edit(./.codex/**)",
+      "Edit(./.claude/**)"
+    ]
+  }
+}
